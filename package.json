@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "jinja2": "^0.0.1",
+    "jupyter": "^0.0.0",
+    "matplotlib": "^1.0.0",
+    "numpy": "^0.0.1",
+    "pandas": "^0.0.3",
+    "seaborn": "^0.0.1-security"
+  }
+}
